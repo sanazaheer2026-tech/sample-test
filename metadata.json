@@ -1,0 +1,6 @@
+{
+  "name": "SANA'S — Luxury Women's Fashion",
+  "description": "Style That Speaks You. Modern, affordable-luxury women's clothing, dresses, co-ord sets, bags, jewelry, and accessories for the USA and UK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
